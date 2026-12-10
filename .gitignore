@@ -17,7 +17,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset
-data/
+data/*
 *.zip
 
 # Research papers
@@ -46,7 +46,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-data/
+data/*
 Research Papers/
 results/
 runs/
@@ -56,3 +56,7 @@ runs/
 *.ckpt
 *.zip
 .env
+
+# Allow the approved Peach sample
+!data/fruitbin_peach_sample_10pct/
+!data/fruitbin_peach_sample_10pct/**
