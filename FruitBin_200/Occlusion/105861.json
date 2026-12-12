@@ -1,0 +1,538 @@
+[
+   {
+      "id" : 0,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 1,
+      "occlusion_value" : 0.0027494109235703945
+   },
+   {
+      "id" : 2,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 3,
+      "occlusion_value" : 0.96010982990264893
+   },
+   {
+      "id" : 4,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 6,
+      "occlusion_value" : 0.97261935472488403
+   },
+   {
+      "id" : 9,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 10,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 11,
+      "occlusion_value" : 0.11709310859441757
+   },
+   {
+      "id" : 12,
+      "occlusion_value" : 0.030542986467480659
+   },
+   {
+      "id" : 13,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 14,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 15,
+      "occlusion_value" : 0.033855266869068146
+   },
+   {
+      "id" : 16,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 18,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 19,
+      "occlusion_value" : 0.065972223877906799
+   },
+   {
+      "id" : 20,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 21,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 22,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 24,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 26,
+      "occlusion_value" : 0.040616247802972794
+   },
+   {
+      "id" : 27,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 28,
+      "occlusion_value" : 0.14114832878112793
+   },
+   {
+      "id" : 30,
+      "occlusion_value" : 0.40563675761222839
+   },
+   {
+      "id" : 32,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 33,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 34,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 35,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 38,
+      "occlusion_value" : 0.35228022933006287
+   },
+   {
+      "id" : 39,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 40,
+      "occlusion_value" : 0.98748046159744263
+   },
+   {
+      "id" : 41,
+      "occlusion_value" : 0.56677615642547607
+   },
+   {
+      "id" : 43,
+      "occlusion_value" : 0.987437903881073
+   },
+   {
+      "id" : 44,
+      "occlusion_value" : 0.27569833397865295
+   },
+   {
+      "id" : 45,
+      "occlusion_value" : 0.14389169216156006
+   },
+   {
+      "id" : 46,
+      "occlusion_value" : 0.1299450546503067
+   },
+   {
+      "id" : 47,
+      "occlusion_value" : 0.14397411048412323
+   },
+   {
+      "id" : 48,
+      "occlusion_value" : 0.29805725812911987
+   },
+   {
+      "id" : 49,
+      "occlusion_value" : 0.674430251121521
+   },
+   {
+      "id" : 50,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 51,
+      "occlusion_value" : 0.1188536137342453
+   },
+   {
+      "id" : 52,
+      "occlusion_value" : 0.75465500354766846
+   },
+   {
+      "id" : 54,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 55,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 56,
+      "occlusion_value" : 0.062138363718986511
+   },
+   {
+      "id" : 57,
+      "occlusion_value" : 0.0022020367905497551
+   },
+   {
+      "id" : 59,
+      "occlusion_value" : 0.00034977265750057995
+   },
+   {
+      "id" : 61,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 62,
+      "occlusion_value" : 0.053054004907608032
+   },
+   {
+      "id" : 63,
+      "occlusion_value" : 0.97792512178421021
+   },
+   {
+      "id" : 64,
+      "occlusion_value" : 0.12842412292957306
+   },
+   {
+      "id" : 66,
+      "occlusion_value" : 0.026838133111596107
+   },
+   {
+      "id" : 67,
+      "occlusion_value" : 0.40214905142784119
+   },
+   {
+      "id" : 68,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 70,
+      "occlusion_value" : 0.63604485988616943
+   },
+   {
+      "id" : 71,
+      "occlusion_value" : 0.010163081809878349
+   },
+   {
+      "id" : 72,
+      "occlusion_value" : 0.83267098665237427
+   },
+   {
+      "id" : 73,
+      "occlusion_value" : 0.82578212022781372
+   },
+   {
+      "id" : 75,
+      "occlusion_value" : 0.79090332984924316
+   },
+   {
+      "id" : 76,
+      "occlusion_value" : 0.86877387762069702
+   },
+   {
+      "id" : 77,
+      "occlusion_value" : 0.0047624199651181698
+   },
+   {
+      "id" : 78,
+      "occlusion_value" : 0.61905598640441895
+   },
+   {
+      "id" : 79,
+      "occlusion_value" : 0.034717302769422531
+   },
+   {
+      "id" : 80,
+      "occlusion_value" : 0.025503503158688545
+   },
+   {
+      "id" : 81,
+      "occlusion_value" : 0.088447421789169312
+   },
+   {
+      "id" : 82,
+      "occlusion_value" : 0.19761410355567932
+   },
+   {
+      "id" : 83,
+      "occlusion_value" : 0.1073007732629776
+   },
+   {
+      "id" : 84,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 85,
+      "occlusion_value" : 0.44773870706558228
+   },
+   {
+      "id" : 86,
+      "occlusion_value" : 0.62703865766525269
+   },
+   {
+      "id" : 87,
+      "occlusion_value" : 0.28415301442146301
+   },
+   {
+      "id" : 88,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 91,
+      "occlusion_value" : 0.69105380773544312
+   },
+   {
+      "id" : 92,
+      "occlusion_value" : 0.065278075635433197
+   },
+   {
+      "id" : 94,
+      "occlusion_value" : 0.0234375
+   },
+   {
+      "id" : 95,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 96,
+      "occlusion_value" : 0.001716247177682817
+   },
+   {
+      "id" : 97,
+      "occlusion_value" : 1
+   },
+   {
+      "id" : 98,
+      "occlusion_value" : 0.99566316604614258
+   },
+   {
+      "id" : 99,
+      "occlusion_value" : 0.4469466507434845
+   },
+   {
+      "id" : 101,
+      "occlusion_value" : 0.0042067309841513634
+   },
+   {
+      "id" : 103,
+      "occlusion_value" : 0.094816684722900391
+   },
+   {
+      "id" : 104,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 106,
+      "occlusion_value" : 0.78161144256591797
+   },
+   {
+      "id" : 107,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 109,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 110,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 111,
+      "occlusion_value" : 0.040109388530254364
+   },
+   {
+      "id" : 112,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 113,
+      "occlusion_value" : 0.98327690362930298
+   },
+   {
+      "id" : 114,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 115,
+      "occlusion_value" : 0.391733318567276
+   },
+   {
+      "id" : 116,
+      "occlusion_value" : 0.095739699900150299
+   },
+   {
+      "id" : 117,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 118,
+      "occlusion_value" : 0.99702560901641846
+   },
+   {
+      "id" : 119,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 121,
+      "occlusion_value" : 0.25417441129684448
+   },
+   {
+      "id" : 122,
+      "occlusion_value" : 0.01865389384329319
+   },
+   {
+      "id" : 123,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 124,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 126,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 127,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 129,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 130,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 131,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 132,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 133,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 134,
+      "occlusion_value" : 0.16705337166786194
+   },
+   {
+      "id" : 135,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 136,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 138,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 139,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 140,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 141,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 143,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 144,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 146,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 147,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 148,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 149,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 150,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 151,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 154,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 155,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 156,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 157,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 158,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 159,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 160,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 162,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 163,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 164,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 166,
+      "occlusion_value" : 0
+   },
+   {
+      "id" : 167,
+      "occlusion_value" : 0
+   }
+]

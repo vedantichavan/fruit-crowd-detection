@@ -1,37 +1,38 @@
-# Python-generated files
+# Python
 __pycache__/
-*.py[oc]
+*.py[cod]
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
 
-# Virtual environments
-.venv
-# Python
+# Virtual environment
 .venv/
-__pycache__/
-*.pyc
+.env
 
-# Jupyter
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-# Dataset
-data/
+# Dataset archives
 *.zip
+
+# Generated and temporary data
+data/
+processed_data/
 
 # Research papers
 Research Papers/
 
-# Model weights and generated results
+# Model weights
 *.pt
 *.pth
 *.ckpt
+
+# Training outputs
 runs/
 results/
 
-# Environment and IDE
-.env
+# IDE settings
 .vscode/
 
 # LaTeX temporary files
@@ -40,19 +41,3 @@ results/
 *.toc
 *.out
 *.synctex.gz
-
-.venv/
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-
-data/
-Research Papers/
-results/
-runs/
-
-*.pt
-*.pth
-*.ckpt
-*.zip
-.env
