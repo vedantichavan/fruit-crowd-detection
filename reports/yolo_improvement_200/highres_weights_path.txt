@@ -1,0 +1,1 @@
+D:\AreaSeminarFruitBin\runs\yolo\fruitbin_200_960\weights\best.pt

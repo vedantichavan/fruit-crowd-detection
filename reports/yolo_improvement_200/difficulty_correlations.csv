@@ -1,0 +1,5 @@
+feature,spearman_rho,images
+mean_occlusion,0.28864464671683643,20
+median_area,-0.039395069893111534,20
+small_fraction,0.13864034212383483,20
+heavy_occlusion_fraction,0.2576800397124025,20

@@ -1,0 +1,2 @@
+Images,Ground truth total,Predicted total,MAE,RMSE,MAPE (%),Count bias,R2,Mean inference (ms),model,dataset_size,confidence,iou
+40,2237,2162,6.925,8.667467911679857,12.697867212000228,-1.875,-0.16078067811996033,8.139564997691195,YOLO11n,200,0.1,0.45
